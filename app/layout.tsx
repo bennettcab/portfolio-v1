@@ -14,7 +14,10 @@ const desc =
   "Portfolio of Chad Bennett, a web developer and user experience designer focused on turning complex business requirements into intuitive digital experiences.";
 
 export const metadata: Metadata = {
-  title: "Chad Bennett - Web Developer & UX Designer",
+  title: {
+    template: "Chad Bennett - %s",
+    default: "Chad Bennett - Web Developer & UX Designer",
+  },
   description: desc,
   metadataBase: new URL("https://chadbennett.dev"),
   alternates: {
