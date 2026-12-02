@@ -12,6 +12,7 @@ const interSans = Inter({
 const globalTitle = "Chad Bennett - Web Developer & User Experience Designer";
 const desc =
   "Portfolio of Chad Bennett, a web developer and user experience designer focused on turning complex business requirements into intuitive digital experiences.";
+const baseUrl = "https://www.chadbennett.dev/";
 
 export const metadata: Metadata = {
   title: {
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     default: "Chad Bennett - Web Developer & UX Designer",
   },
   description: desc,
-  metadataBase: new URL("https://chadbennett.dev"),
+  metadataBase: new URL(baseUrl),
   alternates: {
     canonical: "/",
   },
@@ -63,12 +64,12 @@ const structuredData = {
   "@type": "ProfilePage",
   name: globalTitle,
   description: desc,
-  url: "https://chadbennett.dev/",
+  url: baseUrl,
   mainEntity: {
     "@type": "Person",
     name: "Chad Bennett",
     jobTitle: "Web Developer and User Experience Designer",
-    url: "https://chadbennett.dev/",
+    url: baseUrl,
     sameAs: [
       "https://github.com/bennettcab",
       "https://www.linkedin.com/in/chad-bennett-a22367b0/",
