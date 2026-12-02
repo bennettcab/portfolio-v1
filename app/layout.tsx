@@ -12,6 +12,7 @@ const interSans = Inter({
 const globalTitle = "Chad Bennett - Web Developer & User Experience Designer";
 const desc =
   "Portfolio of Chad Bennett, a web developer and user experience designer focused on turning complex business requirements into intuitive digital experiences.";
+const baseUrl = "https://www.chadbennett.dev/";
 
 export const metadata: Metadata = {
   title: {
@@ -19,12 +20,12 @@ export const metadata: Metadata = {
     default: "Chad Bennett - Web Developer & UX Designer",
   },
   description: desc,
-  metadataBase: new URL("https://chadbennett.dev"),
+  metadataBase: new URL(baseUrl),
   alternates: {
     canonical: "/",
   },
   icons: {
-    icon: [{ url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }],
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
     apple: [
       { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
@@ -40,8 +41,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/opengraph-image.png",
-        width: 2400,
-        height: 1260,
+        width: 1200,
+        height: 630,
         alt: "Chad Bennett - Web Developer and User Experience Designer",
       },
     ],
@@ -63,12 +64,12 @@ const structuredData = {
   "@type": "ProfilePage",
   name: globalTitle,
   description: desc,
-  url: "https://chadbennett.dev/",
+  url: baseUrl,
   mainEntity: {
     "@type": "Person",
     name: "Chad Bennett",
     jobTitle: "Web Developer and User Experience Designer",
-    url: "https://chadbennett.dev/",
+    url: baseUrl,
     sameAs: [
       "https://github.com/bennettcab",
       "https://www.linkedin.com/in/chad-bennett-a22367b0/",
