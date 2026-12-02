@@ -1,0 +1,20 @@
+{
+  "name": "Chad Bennett - Web Developer & UX Designer",
+  "short_name": "Chad Bennett",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#44563f",
+  "theme_color": "#44563f",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -11,6 +11,11 @@ import ImageScratchOff2 from "/public/images/projects/ignite-games/scratch-off-2
 import ImagePlinkGo1 from "/public/images/projects/ignite-games/plink-go-1.png";
 import ImagePlinkGo2 from "/public/images/projects/ignite-games/plink-go-2.png";
 import ImagePlinkGo3 from "/public/images/projects/ignite-games/plink-go-3.png";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Ignite Games Design Project",
+};
 
 export default function StoreCheckoutPage() {
   return (
