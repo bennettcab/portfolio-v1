@@ -4,6 +4,7 @@ import StoreCheckoutThumbnail from "./store-checkout";
 import StoreOrderManagementThumbnail from "./store-order-management";
 import ChallengeClaimDetailsThumbnail from "./challenge-claim-details";
 import IgniteGamesThumbnail from "./ignite-games";
+import PortfolioV1Thumbnail from "./portfolio-v1";
 
 export default function Thumbnail({ name }: { name: ThumbnailNames }) {
   switch (name) {
@@ -15,6 +16,8 @@ export default function Thumbnail({ name }: { name: ThumbnailNames }) {
       return <ChallengeClaimDetailsThumbnail />;
     case "IgniteGames":
       return <IgniteGamesThumbnail />;
+    case "PortfolioV1":
+      return <PortfolioV1Thumbnail />;
     default:
       return <PlaceholderThumbnail />;
   }
