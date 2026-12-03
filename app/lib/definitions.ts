@@ -26,7 +26,8 @@ export type ThumbnailNames =
   | "StoreCheckout"
   | "StoreOrderManagement"
   | "ChallengeClaimDetails"
-  | "IgniteGames";
+  | "IgniteGames"
+  | "PortfolioV1";
 
 export type ParagraphProps = React.HTMLAttributes<HTMLParagraphElement> & {
   size?: "sm" | "base" | "lg";
