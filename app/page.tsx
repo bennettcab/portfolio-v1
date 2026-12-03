@@ -68,6 +68,24 @@ export default function Home() {
   ];
   const projectCardsData: ProjectCardData[] = [
     {
+      title: "Portfolio v1",
+      linkUrl: "/projects/portfolio-v1",
+      descriptionParagraphs: [
+        "My personal portfolio website gave me an excuse to learn new tools and surprised me with some gifts I didn't see coming.",
+      ],
+      thumnailName: "PortfolioV1",
+      skills: [
+        "Design",
+        "Figma",
+        "Development",
+        "React.js",
+        "Next.js",
+        "JavaScript",
+        "TypeScript",
+        "Tailwind CSS",
+      ],
+    },
+    {
       title: "Ignite Games",
       linkUrl: "/projects/ignite-games",
       descriptionParagraphs: [
