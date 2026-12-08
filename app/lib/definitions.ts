@@ -53,3 +53,8 @@ export type AppLinkProps = {
   children: React.ReactNode;
   className?: string;
 };
+
+export type ProjectOverviewDefinition = {
+  label: string;
+  value: string;
+};
