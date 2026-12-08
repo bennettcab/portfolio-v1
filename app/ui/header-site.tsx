@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SocialData } from "../lib/definitions";
 import Icon from "./icons/social-icon";
 
-export default function PageHeader() {
+export default function SiteHeader() {
   const socials: SocialData[] = [
     { name: "GitHub", url: "https://github.com/bennettcab" },
     {

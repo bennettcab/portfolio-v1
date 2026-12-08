@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import "material-symbols";
-import PageHeader from "./ui/header-page";
+import SiteHeader from "./ui/header-site";
 
 const interSans = Inter({
   variable: "--font-inter-sans",
@@ -89,7 +89,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         <div className="justify-center md:flex md:gap-12 lg:gap-24">
-          <PageHeader />
+          <SiteHeader />
           <main className="my-10 max-w-2xl grow">{children}</main>
         </div>
       </body>
