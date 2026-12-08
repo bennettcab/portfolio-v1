@@ -12,6 +12,7 @@ import ImagePlinkGo1 from "/public/images/projects/ignite-games/plink-go-1.png";
 import ImagePlinkGo2 from "/public/images/projects/ignite-games/plink-go-2.png";
 import ImagePlinkGo3 from "/public/images/projects/ignite-games/plink-go-3.png";
 import { Metadata } from "next";
+import ArticleHeading from "@/app/ui/heading-article";
 
 export const metadata: Metadata = {
   title: "Ignite Games Design Project",
@@ -23,8 +24,8 @@ export default function StoreCheckoutPage() {
       <SectionHeader as="h2" backButton={true}>
         Design Project
       </SectionHeader>
-      <section className="mt-5">
-        <SectionHeader as="h3">Ignite Games</SectionHeader>
+      <section>
+        <ArticleHeading as="h3">Ignite Recognition Games</ArticleHeading>
         <Paragraph>
           I should admit this up front: I’m not a video gamer. Board games? Yes!
           Card games? I’m in! As a kid, I played Sonic, racing games, football
@@ -49,8 +50,8 @@ export default function StoreCheckoutPage() {
           plinko style game.
         </Paragraph>
       </section>
-      <section className="mt-10">
-        <SectionHeader as="h3">Space Race</SectionHeader>
+      <section>
+        <ArticleHeading as="h4">Space Race</ArticleHeading>
         <Paragraph>
           I know if Andy Weir were ever to see this game he would give me a hard
           time for its scientific inaccuracies, but rockets just look better
@@ -82,7 +83,7 @@ export default function StoreCheckoutPage() {
         />
       </section>
       <section className="mt-10">
-        <SectionHeader as="h3">Scratch Off</SectionHeader>
+        <ArticleHeading as="h4">Scratch Off</ArticleHeading>
         <Paragraph>
           Scratch Off is a straightforward lottery style scratch off card.
           Scratch the gray area to see what you’ve won. Why a chicken? Mostly
@@ -100,8 +101,8 @@ export default function StoreCheckoutPage() {
           className="mt-2"
         />
       </section>
-      <section className="mt-10">
-        <SectionHeader as="h3">PlinkGO!</SectionHeader>
+      <section>
+        <ArticleHeading as="h4">PlinkGO!</ArticleHeading>
         <Paragraph>
           There was a time when Price is Right was a part of my brother’s and my
           daily summer routine. Plinko was my favorite game on the show. Thus

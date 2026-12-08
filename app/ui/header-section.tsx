@@ -9,18 +9,11 @@ export default function SectionHeader({
   ...props
 }: SectionHeaderProps) {
   const Heading = Component;
-  const headingStyles = {
-    h2: "text-orange-400 uppercase",
-    h3: "font-medium text-white",
-    h4: "font-medium text-white text-sm",
-  };
 
   return (
-    <div
-      className={`${backButton ? "flex justify-between" : undefined} ${Heading === "h2" ? "mb-3" : undefined}`.trim()}
-    >
+    <div className={backButton ? "flex justify-between" : undefined}>
       <Heading
-        className={`${headingStyles[Heading]} ${className}`.trim()}
+        className={`mb-3 text-orange-400 uppercase ${className}`.trim()}
         {...props}
       >
         {children}
