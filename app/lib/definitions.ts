@@ -35,7 +35,7 @@ export type ParagraphProps = React.HTMLAttributes<HTMLParagraphElement> & {
 };
 
 export type SectionHeaderProps = React.HTMLAttributes<HTMLHeadingElement> & {
-  as?: "h2" | "h3" | "h4";
+  as?: "h2" | "h3" | "h4" | "h5" | "h6";
   children: React.ReactNode;
   className?: string;
   backButton?: boolean;
