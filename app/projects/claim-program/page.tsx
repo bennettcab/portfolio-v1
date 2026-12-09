@@ -8,8 +8,7 @@ import Image from "next/image";
 import ImageV1 from "/public/images/projects/challenge-claim/v1.png";
 import ImageV2 from "/public/images/projects/challenge-claim/v2.png";
 import ImageV2Gif from "/public/images/projects/challenge-claim/v2.gif";
-import ImageV3ClaimsManual from "/public/images/projects/challenge-claim/v3-claims-manual.png";
-import ImageV3ClaimsAuto from "/public/images/projects/challenge-claim/v3-claims-auto.png";
+import ImageV3ClaimsReview from "/public/images/projects/challenge-claim/v3-claims-review.gif";
 import ImageV3Rewards from "/public/images/projects/challenge-claim/v3-rewards.png";
 import ImageV4ClaimsManual from "/public/images/projects/challenge-claim/v4-claims-manual.png";
 import ImageV4Rewards from "/public/images/projects/challenge-claim/v4-rewards.png";
@@ -260,16 +259,10 @@ export default function PortfolioV1() {
           this approach.
         </Paragraph>
         <figure className="my-6 flex flex-col items-center">
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            <Image
-              alt="Version 3 prototype showing claim program setup with manually reviewed submissions"
-              src={ImageV3ClaimsManual}
-            />
-            <Image
-              alt="Version 3 prototype showing claim program setup with automatically reviewed submissions"
-              src={ImageV3ClaimsAuto}
-            />
-          </div>
+          <Image
+            alt="Version 3 prototype showing claim program setup toggling between manually and automatically reviewed submissions"
+            src={ImageV3ClaimsReview}
+          />
           <figcaption className="mt-2 text-center text-sm text-white/40">
             Version 3: Claim review (manual or automatic) is now the major
             decision point on how claims are configured.
