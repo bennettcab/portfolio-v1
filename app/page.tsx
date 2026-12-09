@@ -68,6 +68,15 @@ export default function Home() {
   ];
   const projectCardsData: ProjectCardData[] = [
     {
+      title: "Ignite Claim Program",
+      linkUrl: "/projects/claim-program",
+      descriptionParagraphs: [
+        "This is one of Ignite Recognition’s tent poles. Users submit a claim and upon manager approval they earn a points reward.",
+      ],
+      thumnailName: "ChallengeClaimDetails",
+      skills: ["Design", "Development", "TypeScript", "Vue", "Vuetify"],
+    },
+    {
       title: "Portfolio v1",
       linkUrl: "/projects/portfolio-v1",
       descriptionParagraphs: [
@@ -94,30 +103,6 @@ export default function Home() {
       thumnailName: "IgniteGames",
       skills: ["Design", "Adobe XD", "Adobe Photoshop", "Adobe Illustrator"],
     },
-    // {
-    //   title: "Store Checkout*",
-    //   descriptionParagraphs: [
-    //     "This was a fun one. Developing checkout pages correctly is critical. The Ignite Recognition checkout increases the degree of difficulty with business rules accounting for 1099 status and digital/physical product delivery.",
-    //   ],
-    //   thumnailName: "StoreCheckout",
-    //   skills: ["Design", "Development", "TypeScript", "Vue", "Vuetify"],
-    // },
-    // {
-    //   title: "Order Management Improvement*",
-    //   descriptionParagraphs: [
-    //     "To improve a customer support page that was missing key information, I exceeded expectations on a project with a quick turnaround.",
-    //   ],
-    //   thumnailName: "StoreOrderManagement",
-    //   skills: ["Development", "TypeScript", "Vue", "Vuetify"],
-    // },
-    // {
-    //   title: "Claim Program*",
-    //   descriptionParagraphs: [
-    //     "This is one of Ignite Recognition’s tent poles. Users submit a claim and upon manager approval they earn a points reward.",
-    //   ],
-    //   thumnailName: "ChallengeClaimDetails",
-    //   skills: ["Design", "Development", "TypeScript", "Vue", "Vuetify"],
-    // },
   ];
 
   return (
@@ -155,7 +140,6 @@ export default function Home() {
             <ProjectCard cardData={data} />
           </div>
         ))}
-        <div className="text-xs italic">More projects coming soon...</div>
       </div>
       <div>
         <SectionHeader as="h2">Experience</SectionHeader>

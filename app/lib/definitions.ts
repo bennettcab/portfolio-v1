@@ -34,8 +34,14 @@ export type ParagraphProps = React.HTMLAttributes<HTMLParagraphElement> & {
   variant?: "default" | "muted";
 };
 
+export type ArticleHeadingProps = React.HTMLAttributes<HTMLHeadingElement> & {
+  as?: "h2" | "h3" | "h4" | "h5" | "h6";
+  children: React.ReactNode;
+  className?: string;
+};
+
 export type SectionHeaderProps = React.HTMLAttributes<HTMLHeadingElement> & {
-  as?: "h2" | "h3" | "h4";
+  as?: "h2" | "h3" | "h4" | "h5" | "h6";
   children: React.ReactNode;
   className?: string;
   backButton?: boolean;
@@ -52,4 +58,9 @@ export type AppLinkProps = {
   openInNewWindow?: boolean;
   children: React.ReactNode;
   className?: string;
+};
+
+export type ProjectOverviewDefinition = {
+  label: string;
+  value: string;
 };

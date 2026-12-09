@@ -2,6 +2,7 @@ import { Paragraph } from "@/app/ui/text-paragraph";
 import AppLink from "@/app/ui/link-app";
 import SectionHeader from "@/app/ui/header-section";
 import { Metadata } from "next";
+import ArticleHeading from "@/app/ui/heading-article";
 
 export const metadata: Metadata = {
   title: "Portfolio v1 Design & Development Project",
@@ -14,7 +15,7 @@ export default function PortfolioV1() {
         Design & Development Project
       </SectionHeader>
       <section className="mt-5">
-        <SectionHeader as="h3">Portfolio v1</SectionHeader>
+        <ArticleHeading as="h3">Portfolio v1</ArticleHeading>
         <Paragraph>
           I created this website with two goals: to highlight work from my
           career and to learn something new. What I didn't expect was how much
@@ -22,7 +23,7 @@ export default function PortfolioV1() {
           uncertain time. Finding and solving problems, learning, and publishing
           work give me a sense of purpose and help me get into a flow.
         </Paragraph>
-        <SectionHeader as="h3">Design</SectionHeader>
+        <ArticleHeading as="h4">Design</ArticleHeading>
         <Paragraph>
           I designed the site with Figma. I've used Adobe XD for years to create
           my designs and prototypes and wanted to try a new tool. After a few
@@ -52,7 +53,7 @@ export default function PortfolioV1() {
           Some of these approaches then found their way back into my resume,
           closing the loop on my design.
         </Paragraph>
-        <SectionHeader as="h3">Development</SectionHeader>
+        <ArticleHeading as="h4">Development</ArticleHeading>
         <Paragraph>
           I knew I wanted to build this site with React.js. Since I'd been
           working mostly in Vue.js, I wanted hands-on experience with React.
@@ -77,7 +78,7 @@ export default function PortfolioV1() {
           styles are composed directly in markup, it encourages me to make
           reusable components to avoid repeating long lists of class names.
         </Paragraph>
-        <SectionHeader as="h3">Conclusion</SectionHeader>
+        <ArticleHeading as="h4">Conclusion</ArticleHeading>
         <Paragraph>
           The project has exceeded my expectations. It's given me a practical
           way to show my work and learn new tools, while also providing a

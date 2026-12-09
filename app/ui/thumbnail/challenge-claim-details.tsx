@@ -1,11 +1,6 @@
 import Image from "next/image";
-import ThumbnailImage from "/public/images/projects/challenge-claim/claim-details-1.png";
+import ThumbnailImage from "/public/images/projects/challenge-claim/claim-thumbnail.png";
 
 export default function ChallengeClaimDetailsThumbnail() {
-  return (
-    <Image
-      src={ThumbnailImage}
-      alt="Claim challenge details page for Ignite Recognition"
-    />
-  );
+  return <Image src={ThumbnailImage} alt="Ignite claim program thumbnail" />;
 }
