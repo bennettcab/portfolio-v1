@@ -1,7 +1,6 @@
 import { ExperienceData } from "@/app/lib/definitions";
 import SkillsChips from "../chips-skills";
 import { Paragraph } from "../text-paragraph";
-import SectionHeader from "../header-section";
 
 export default function ExperienceCard({
   experienceData,
