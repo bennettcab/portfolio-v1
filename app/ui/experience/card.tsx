@@ -10,9 +10,9 @@ export default function ExperienceCard({
 }) {
   return (
     <div>
-      <SectionHeader as="h3" className="mb-0">
+      <h3 className="mb-0 text-lg font-medium text-white">
         {experienceData.title}
-      </SectionHeader>
+      </h3>
       <div className="flex justify-between font-light">
         <h4 className="text-sm">{experienceData.companyName}</h4>
         <div className="text-sm italic">{experienceData.timeFrame}</div>
