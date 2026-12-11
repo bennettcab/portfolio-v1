@@ -16,6 +16,20 @@ import ArticleHeading from "@/app/ui/heading-article";
 
 export const metadata: Metadata = {
   title: "Ignite Games Design Project",
+  openGraph: {
+    images: [
+      {
+        url: "/images/projects/ignite-games/ignite-games-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Ignite Recognition Games",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/projects/ignite-games/ignite-games-og-image.png"],
+  },
 };
 
 export default function StoreCheckoutPage() {

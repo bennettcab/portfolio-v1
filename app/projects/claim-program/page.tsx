@@ -15,6 +15,20 @@ import ImageV4Rewards from "/public/images/projects/challenge-claim/v4-rewards.p
 
 export const metadata: Metadata = {
   title: "The Evolution of Claim Programs in Ignite Recognition",
+  openGraph: {
+    images: [
+      {
+        url: "/images/projects/challenge-claim/claims-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The Evolution of Claim Programs in Ignite Recognition",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/images/projects/challenge-claim/claims-og-image.png"],
+  },
 };
 
 export default function PortfolioV1() {
