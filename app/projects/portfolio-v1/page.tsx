@@ -3,12 +3,26 @@ import AppLink from "@/app/ui/link-app";
 import SectionHeader from "@/app/ui/header-section";
 import { Metadata } from "next";
 import ArticleHeading from "@/app/ui/heading-article";
+import { ProjectOverviewDefinition } from "@/app/lib/definitions";
+import ProjectOverview from "@/app/ui/project/overview";
 
 export const metadata: Metadata = {
   title: "Portfolio v1 Design & Development Project",
 };
 
 export default function PortfolioV1() {
+  const overviewData: ProjectOverviewDefinition[] = [
+    { label: "Product", value: "chadbennett.dev" },
+    { label: "Project", value: "Portfolio v1" },
+    { label: "Role", value: "UX Designer / Web Developer" },
+    { label: "Platform", value: "Website" },
+    {
+      label: "Tools & Technologies",
+      value: "Figma, HTML, Tailwind CSS, React.js, Next.js, TypeScript",
+    },
+    { label: "Timeline", value: "October 2026 - Present" },
+  ];
+
   return (
     <article>
       <SectionHeader as="h2" backButton={true}>
@@ -16,6 +30,14 @@ export default function PortfolioV1() {
       </SectionHeader>
       <section className="mt-5">
         <ArticleHeading as="h3">Portfolio v1</ArticleHeading>
+      </section>
+      <section aria-labelledby="project-overview">
+        <ArticleHeading as="h4" id="project-overview">
+          Project Overview
+        </ArticleHeading>
+        <ProjectOverview definitions={overviewData} />
+      </section>
+      <section>
         <Paragraph>
           I created this website with two goals: to highlight work from my
           career and to learn something new. What I didn't expect was how much
@@ -23,6 +45,8 @@ export default function PortfolioV1() {
           uncertain time. Finding and solving problems, learning, and publishing
           work give me a sense of purpose and help me get into a flow.
         </Paragraph>
+      </section>
+      <section>
         <ArticleHeading as="h4">Design</ArticleHeading>
         <Paragraph>
           I designed the site with Figma. I've used Adobe XD for years to create
@@ -53,6 +77,8 @@ export default function PortfolioV1() {
           Some of these approaches then found their way back into my resume,
           closing the loop on my design.
         </Paragraph>
+      </section>
+      <section>
         <ArticleHeading as="h4">Development</ArticleHeading>
         <Paragraph>
           I knew I wanted to build this site with React.js. Since I'd been

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PortfolioV1() {
+export default function ClaimProject() {
   const overviewData: ProjectOverviewDefinition[] = [
     { label: "Product", value: "Ignite Recognition" },
     { label: "Project", value: "Claim Program Configuration" },

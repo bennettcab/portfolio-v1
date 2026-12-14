@@ -13,6 +13,8 @@ import ImagePlinkGo2 from "/public/images/projects/ignite-games/plink-go-2.png";
 import ImagePlinkGo3 from "/public/images/projects/ignite-games/plink-go-3.png";
 import { Metadata } from "next";
 import ArticleHeading from "@/app/ui/heading-article";
+import { ProjectOverviewDefinition } from "@/app/lib/definitions";
+import ProjectOverview from "@/app/ui/project/overview";
 
 export const metadata: Metadata = {
   title: "Ignite Games Design Project",
@@ -33,6 +35,22 @@ export const metadata: Metadata = {
 };
 
 export default function StoreCheckoutPage() {
+  const overviewData: ProjectOverviewDefinition[] = [
+    { label: "Product", value: "Ignite Recognition" },
+    { label: "Project", value: "Game Rewards" },
+    { label: "Role", value: "UX Designer" },
+    { label: "Platform", value: "Web Application" },
+    {
+      label: "Collaboration",
+      value: "Commercial, Project Management, and Development Teams",
+    },
+    {
+      label: "Tools & Technologies",
+      value: "Adobe XD, Adobe Photoshop",
+    },
+    { label: "Timeline", value: "Nov. 2024" },
+  ];
+
   return (
     <>
       <SectionHeader as="h2" backButton={true}>
@@ -40,6 +58,14 @@ export default function StoreCheckoutPage() {
       </SectionHeader>
       <section>
         <ArticleHeading as="h3">Ignite Recognition Games</ArticleHeading>
+      </section>
+      <section aria-labelledby="project-overview">
+        <ArticleHeading as="h4" id="project-overview">
+          Project Overview
+        </ArticleHeading>
+        <ProjectOverview definitions={overviewData} />
+      </section>
+      <section>
         <Paragraph>
           I should admit this up front: I’m not a video gamer. Board games? Yes!
           Card games? I’m in! As a kid, I played Sonic, racing games, football
